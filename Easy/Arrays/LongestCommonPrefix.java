@@ -1,4 +1,6 @@
-public class 2LongestCommonPrefix {
+
+import java .util.* ;
+public class LongestCommonPrefix {
    public String longestCommonPrefix(String[] strs) {
         Arrays.sort(strs);
         StringBuilder s=new StringBuilder();
