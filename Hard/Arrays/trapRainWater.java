@@ -29,6 +29,6 @@ public class trapRainWater {
             finalsol += (waterlevel - height[i]);
 
         }
-        return finalsol;
+        return finalsol;             
     }
 }
